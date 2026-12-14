@@ -12,12 +12,13 @@ cask "pitwall" do
     strategy :github_latest
   end
 
+  depends_on macos: :catalina
+
   app "Pitwall.app"
 
   # Not notarized: drop the quarantine flag so Gatekeeper doesn't block the first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Pitwall.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Pitwall.app"], must_succeed: false
   end
 
   zap trash: [

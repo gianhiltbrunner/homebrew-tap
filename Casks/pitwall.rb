@@ -12,7 +12,7 @@ cask "pitwall" do
     strategy :github_latest
   end
 
-  depends_on macos: :catalina
+  depends_on :macos
 
   app "Pitwall.app"
 
@@ -24,8 +24,8 @@ cask "pitwall" do
   zap trash: [
     "~/Library/Application Support/ch.hiltbrunner.pitwall",
     "~/Library/Caches/ch.hiltbrunner.pitwall",
-    "~/Library/WebKit/ch.hiltbrunner.pitwall",
     "~/Library/Preferences/ch.hiltbrunner.pitwall.plist",
     "~/Library/Saved Application State/ch.hiltbrunner.pitwall.savedState",
+    "~/Library/WebKit/ch.hiltbrunner.pitwall",
   ]
 end

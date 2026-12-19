@@ -1,6 +1,6 @@
 cask "orangery" do
-  version "0.3.0"
-  sha256 "b5df5a79cee15354072ddd2cc85d02c62847ec421c6245c721f8e23f693520d7"
+  version "0.3.1"
+  sha256 "35fe89bce983cccecb5bb89fd19e446c70d9062a592588efc4c7370c895977ff"
 
   url "https://github.com/gianhiltbrunner/orangery/releases/download/v#{version}/Orangery-#{version}-macos.zip"
   name "Orangery"
